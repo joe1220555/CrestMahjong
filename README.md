@@ -45,6 +45,8 @@ Oraxen/items/crestmahjong.yml
 Oraxen/pack/textures/crestmahjong/tiles/*.png
 ```
 
+牌面採用 [lietxia/mahjong_graphic](https://github.com/lietxia/mahjong_graphic) 的預設直牌風格，第三方圖片授權說明收錄於 `oraxen/THIRD_PARTY_NOTICES.md`。
+
 安裝後重新啟動伺服器，讓 Oraxen 產生並發送新的資源包。
 
 ## 遊玩指令

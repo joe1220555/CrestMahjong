@@ -10,9 +10,4 @@ plugins/Oraxen/
 
 合併後重新啟動伺服器，或依 Oraxen 文件重新載入並產生資源包。玩家必須接受 Oraxen 資源包才能看見麻將牌面。
 
-設定檔與 42 張牌面材質由 `tools/GenerateTileTextures.java` 產生。重新產生方式：
-
-```bash
-javac tools/GenerateTileTextures.java
-java -cp tools GenerateTileTextures
-```
+全部 42 張牌面採用 `lietxia/mahjong_graphic` 的「預設風格／直牌」PNG，包含萬、筒、條、風牌、三元牌與台灣十六張使用的八張花牌。圖片來源、固定版本與授權條款記錄在 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
