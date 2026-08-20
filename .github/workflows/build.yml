@@ -33,4 +33,6 @@ jobs:
       - uses: actions/upload-artifact@v7
         with:
           name: CrestMahjong
-          path: build/libs/CrestMahjong.jar
+          path: |
+            build/libs/CrestMahjong.jar
+            build/distributions/CrestMahjong-distribution.zip

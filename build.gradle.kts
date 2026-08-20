@@ -16,6 +16,7 @@ java {
 
 dependencies {
     compileOnly(files("api/boardgames-api.jar"))
+    testImplementation(files("api/boardgames-api.jar"))
     testImplementation("org.junit.jupiter:junit-jupiter:5.11.4")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 }
@@ -38,4 +39,20 @@ tasks.processResources {
 
 tasks.jar {
     archiveFileName.set("CrestMahjong.jar")
+}
+
+val distributionZip by tasks.registering(Zip::class) {
+    dependsOn(tasks.jar)
+    archiveFileName.set("CrestMahjong-distribution.zip")
+    destinationDirectory.set(layout.buildDirectory.dir("distributions"))
+    from(tasks.jar.map { it.archiveFile }) {
+        into("CrestBoardGames/modules")
+    }
+    from("oraxen") {
+        into("Oraxen")
+    }
+}
+
+tasks.build {
+    dependsOn(distributionZip)
 }
