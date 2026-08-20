@@ -6,6 +6,7 @@ import tw.crestnetwork.boardgames.api.GameDefinition;
 import tw.crestnetwork.boardgames.api.GameSession;
 import tw.crestnetwork.boardgames.api.ModuleContext;
 import tw.crestnetwork.boardgames.api.ModuleDescription;
+import tw.crestnetwork.boardgames.modules.mahjong.game.CrestMahjongGameSession;
 
 public final class CrestMahjongModule implements BoardGameModule {
     private ModuleContext context;
@@ -32,6 +33,6 @@ public final class CrestMahjongModule implements BoardGameModule {
 
     @Override
     public GameSession createSession(GameCreationContext creationContext) {
-        throw new UnsupportedOperationException("台灣麻將對局狀態機尚未接上實體牌桌");
+        return new CrestMahjongGameSession(creationContext);
     }
 }
