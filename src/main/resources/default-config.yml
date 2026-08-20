@@ -1,0 +1,11 @@
+enabled: true
+rules:
+  players: 4
+  hand-size: 16
+  flowers: true
+  multiple-winners: false
+  minimum-tai: 0
+  dealer-continuation: true
+  action-seconds: 30
+bots:
+  enabled: true
